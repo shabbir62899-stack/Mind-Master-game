@@ -1,0 +1,19 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0,#2a1463,#0d0824 55%,#060414);color:#f1edff;font-family:system-ui,"Noto Sans Devanagari",sans-serif}
+#app{max-width:480px;margin:auto;padding:calc(16px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom));text-align:center;animation:in .3s}
+button{font:inherit;color:inherit;min-height:46px;border:1px solid #7657e8;border-radius:14px;background:#1b1240;cursor:pointer;transition:transform .1s}
+button:active{transform:scale(.93)}button:focus-visible{outline:3px solid #5ee7ff}button:disabled{opacity:.35}
+.big{display:block;width:100%;margin:12px 0;font-size:1.15rem;font-weight:700}
+.main{background:linear-gradient(90deg,#8b3dff,#2874ff);box-shadow:0 0 24px #6d45ff99;border:0}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px}header button{min-width:48px}
+.logo{width:150px;margin:7vh auto 8px;display:block;filter:drop-shadow(0 0 16px #8b5cff);animation:float 3s ease-in-out infinite}
+h1{font-size:2.5rem;letter-spacing:2px;margin:0;text-shadow:0 0 18px #9b5cff}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:16px}.grid button{padding:6px 0}
+.grid small{display:block;color:#ffd75e;font-size:.65rem;min-height:1em}
+.card{background:#150e36cc;border:1px solid #3c2a8a;border-radius:20px;padding:18px;margin:16px 0;font-size:1.15rem;line-height:1.6;white-space:pre-line}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;font-size:1.3rem}
+.board{display:grid;gap:3px}.board button{min-height:0;aspect-ratio:1;padding:0;font-size:clamp(18px,6vw,28px);border-radius:8px}
+.seq{font-size:2rem;letter-spacing:5px;word-break:break-all}.typed{font-size:1.7rem;min-height:2.6rem}
+.bad{animation:shake .35s}.stars{font-size:3rem;color:#ffd75e;animation:pop .6s}
+@keyframes in{from{opacity:0}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes shake{25%{transform:translateX(-9px)}75%{transform:translateX(9px)}}@keyframes pop{from{transform:scale(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
